@@ -1,0 +1,18 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "RAG learning repository — from naive baseline to production patterns"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.112.0",
+    "chromadb>=1.5.9",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "numpy>=2.5.0",
+    "openai>=2.44.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.2.2",
+    "ragas>=0.4.3",
+    "sentence-transformers>=5.6.0",
+]
